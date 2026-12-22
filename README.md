@@ -26,7 +26,9 @@ Dans l'ordre d'affichage :
    ligne noire à la largeur du contenu) : nom en gras, fonction et
    photo de profil circulaire (section `intro` de la config).
    Remplacez `assets/images/profile.svg` par votre photo.
-2. **Citation** : texte en italique entre deux guillemets noirs
+2. **Citation** : texte en italique justifié, entre deux guillemets
+   noirs arrondis (cercles), chacun sur sa propre ligne :
+   ouvrant en haut à gauche, fermant en bas à droite
    (section `about`, variable `content`).
 3. **Box à onglets** : section `tabs` de la config. Chaque entrée ajoute
    un onglet avec son titre (`label`) et son contenu (`content`).
