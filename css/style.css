@@ -217,8 +217,11 @@ body {
 }
 
 /* Auteur surligné (option "highlightedAuthor" dans js/data.js) :
-   souligné plutôt que mis en gras */
+   souligné, PAS en gras. Attention : l'élément <strong> utilisé dans
+   js/main.js est en gras par défaut dans les navigateurs, d'où le
+   font-weight: normal ci-dessous. */
 .author-highlight {
+  font-weight: normal;
   text-decoration: underline;
 }
 
