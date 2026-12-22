@@ -231,6 +231,20 @@ body {
   margin-top: 0.25rem;
 }
 
+/* Ligne de liens sous la revue ("Journal Publication", "Pre-print") */
+.entry-links {
+  margin-top: 0.25rem;
+}
+
+.entry-link {
+  color: #000000;
+  margin-right: 1rem;
+}
+
+.entry-link:last-child {
+  margin-right: 0;
+}
+
 /* Mention "Invited" (uniquement si invited = "true" dans js/data.js) */
 .entry-invited {
   display: inline-block;

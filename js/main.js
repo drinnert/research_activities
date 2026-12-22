@@ -156,6 +156,20 @@ function buildAuthors(authors, highlighted) {
 }
 
 /*
+ * Construit un lien externe : l'URL et le texte affiché sont fournis.
+ * Le lien s'ouvre dans un nouvel onglet.
+ */
+function buildLink(url, label) {
+  const link = document.createElement("a");
+  link.className = "entry-link";
+  link.href = url;
+  link.textContent = label;
+  link.target = "_blank";
+  link.rel = "noopener";
+  return link;
+}
+
+/*
  * Construit une liste d'entrées classée par année
  * (plus récente en premier). Chaque année a son titre souligné
  * d'une ligne noire (classes entry-* de css/style.css).
@@ -188,7 +202,8 @@ function buildYearGroups(entries, renderItem) {
 
 /*
  * Onglet "International Publications" :
- * titre en gras, auteurs, revue en italique, et bouton déroulant
+ * titre en gras, auteurs, revue en italique, liens "Journal
+ * Publication" et "Pre-print" (si renseignés), et bouton déroulant
  * "Abstract" qui affiche le résumé sur fond grisé.
  */
 function buildPublications(publications) {
@@ -204,6 +219,18 @@ function buildPublications(publications) {
     const journal = document.createElement("p");
     journal.className = "entry-venue";
     journal.textContent = pub.journal;
+
+    // Ligne de liens sous la revue : "Journal Publication" et
+    // "Pre-print" (ce dernier uniquement si le lien n'est pas vide)
+    const links = document.createElement("p");
+    links.className = "entry-links";
+
+    if (pub.journal_link) {
+      links.appendChild(buildLink(pub.journal_link, "Journal Publication"));
+    }
+    if (pub["pre-print"]) {
+      links.appendChild(buildLink(pub["pre-print"], "Pre-print"));
+    }
 
     // Bouton déroulant "Abstract" et son contenu masqué par défaut
     const abstractButton = document.createElement("button");
@@ -225,6 +252,7 @@ function buildPublications(publications) {
     item.appendChild(title);
     item.appendChild(buildAuthors(pub.authors));
     item.appendChild(journal);
+    if (links.children.length > 0) item.appendChild(links);
     item.appendChild(abstractButton);
     item.appendChild(abstract);
     return item;

@@ -16,12 +16,17 @@ const SITE_DATA = {
 
   /* ---------- Publications ----------
      Pour chaque publication, renseignez :
-       year    : année de publication (nombre, ex. 2024)
-       title   : titre de la publication (affiché en gras)
-       authors : auteurs (noms séparés par des virgules)
-       journal : revue (affichée en italique)
-       abstract: texte complémentaire, affiché sur fond grisé en
-                 cliquant sur le bouton "Abstract" */
+       year         : année de publication (nombre, ex. 2024)
+       title        : titre de la publication (affiché en gras)
+       authors      : auteurs (noms séparés par des virgules)
+       journal      : revue (affichée en italique)
+       journal_link : lien vers la publication sur le site de la revue
+                      (texte du lien : "Journal Publication")
+       "pre-print"  : lien vers la prépublication. La clé est écrite
+                      entre guillemets à cause du tiret. Laissez ""
+                      pour masquer le lien "Pre-print".
+       abstract     : texte complémentaire, affiché sur fond grisé en
+                      cliquant sur le bouton "Abstract" */
 
   publications: [
     {
@@ -29,6 +34,8 @@ const SITE_DATA = {
       title: "Titre de la publication 1",
       authors: "Prénom Nom, Prénom Nom",
       journal: "Nom de la revue",
+      journal_link: "https://example.com/article-1",
+      "pre-print": "https://example.com/preprint-1",
       abstract: "Résumé de la publication 1 : contexte, méthode, résultats...",
     },
     {
@@ -36,6 +43,8 @@ const SITE_DATA = {
       title: "Titre de la publication 2",
       authors: "Prénom Nom",
       journal: "Nom de la revue",
+      journal_link: "https://example.com/article-2",
+      "pre-print": "", // vide : le lien "Pre-print" ne s'affichera pas
       abstract: "Résumé de la publication 2 : contexte, méthode, résultats...",
     },
     // Ajoutez vos publications ici...
