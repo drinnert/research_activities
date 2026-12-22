@@ -60,22 +60,24 @@ const SITE_CONFIG = {
 
 
   /* ---------- Box à onglets ----------
-     Deux formes d'entrée possible :
+     Trois formes d'entrée possible :
 
        { label: "Titre", content: "Texte du panneau" }
          -> onglet avec un contenu texte simple.
 
        { label: "Titre", type: "publications" }
-         -> onglet dont le contenu est la liste des publications,
-            construite automatiquement depuis js/data.js.
+         -> liste des publications (SITE_DATA.publications de js/data.js).
+
+       { label: "Titre", type: "conferences" }
+         -> liste des communications en conférence
+            (SITE_DATA.conferences de js/data.js).
 
      Ajoutez, supprimez ou réordonnez des entrées pour modifier les
      onglets. Le premier onglet de la liste est actif au chargement. */
 
   tabs: [
     { label: "International Publications", type: "publications" },
-    { label: "Projets", content: "Contenu de l'onglet Projets." },
-    { label: "Contact", content: "Contenu de l'onglet Contact." },
+    { label: "Conference Communications", type: "conferences" },
   ],
 
 

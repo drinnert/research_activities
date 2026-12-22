@@ -9,7 +9,8 @@
    - data-config-src="chemin"    : remplit l'attribut src (images)
    - data-config-mailto="chemin" : remplit le texte ET le lien e-mail
    - la box à onglets est construite depuis config.tabs
-   - l'onglet de type "publications" est construit depuis SITE_DATA
+   - les onglets de type "publications" et "conferences" sont construits
+     depuis les collections correspondantes de SITE_DATA
 
    Exemple : <h1 data-config="intro.name"></h1> est rempli avec
    SITE_CONFIG.intro.name.
@@ -72,6 +73,11 @@ document.addEventListener("DOMContentLoaded", () => {
  * Le premier onglet est actif par défaut.
  * Clic sur un onglet : il devient actif et son panneau de contenu s'affiche,
  * les autres panneaux sont masqués.
+ *
+ * Trois formes d'onglet dans config.tabs :
+ * - { label, content }                  : contenu texte simple
+ * - { label, type: "publications" }     : liste depuis SITE_DATA.publications
+ * - { label, type: "conferences" }      : liste depuis SITE_DATA.conferences
  */
 function buildTabs(tabs) {
   const box = document.getElementById("tabs-box");
@@ -88,13 +94,13 @@ function buildTabs(tabs) {
     button.className = "tab-button" + (index === 0 ? " active" : "");
     button.textContent = tab.label;
 
-    // Panneau de contenu associé à l'onglet :
-    // - type "publications" : liste construite depuis js/data.js
-    // - sinon : contenu texte simple
+    // Panneau de contenu associé à l'onglet
     const panel = document.createElement("div");
     panel.className = "tab-panel";
     if (tab.type === "publications") {
       panel.appendChild(buildPublications(SITE_DATA.publications));
+    } else if (tab.type === "conferences") {
+      panel.appendChild(buildConferences(SITE_DATA.conferences));
     } else {
       panel.textContent = tab.content;
     }
@@ -118,56 +124,88 @@ function buildTabs(tabs) {
 }
 
 /*
- * Construit la liste des publications classée par année
- * (plus récente en premier), à partir de SITE_DATA.publications.
- * Chaque publication possède un bouton "Abstract" qui affiche
- * ou masque son texte complémentaire.
+ * Construit la ligne des auteurs à partir d'une chaîne
+ * "Prénom Nom, Prénom Nom".
+ * Si "highlighted" est fourni, l'auteur dont le nom correspond
+ * exactement est surligné en gras.
  */
-function buildPublications(publications) {
+function buildAuthors(authors, highlighted) {
+  const p = document.createElement("p");
+  p.className = "entry-authors";
+  authors.split(",").forEach((name, index) => {
+    if (index > 0) p.appendChild(document.createTextNode(", "));
+    const clean = name.trim();
+    if (highlighted && clean === highlighted) {
+      const strong = document.createElement("strong");
+      strong.className = "author-highlight";
+      strong.textContent = clean;
+      p.appendChild(strong);
+    } else {
+      p.appendChild(document.createTextNode(clean));
+    }
+  });
+  return p;
+}
+
+/*
+ * Construit une liste d'entrées classée par année
+ * (plus récente en premier). Chaque année a son titre souligné
+ * d'une ligne noire (classes entry-* de css/style.css).
+ * "renderItem" doit retourner l'élément <li> d'une entrée.
+ */
+function buildYearGroups(entries, renderItem) {
   const container = document.createElement("div");
-  const sorted = [...publications].sort((a, b) => b.year - a.year);
+  const sorted = [...entries].sort((a, b) => b.year - a.year);
 
   let currentYear = null;
   let list = null;
 
-  sorted.forEach((pub) => {
+  sorted.forEach((entry) => {
     // Nouvelle année : titre d'année + nouvelle liste
-    if (pub.year !== currentYear) {
-      currentYear = pub.year;
+    if (entry.year !== currentYear) {
+      currentYear = entry.year;
       const heading = document.createElement("h3");
-      heading.className = "pub-year";
+      heading.className = "entry-year";
       heading.textContent = currentYear;
       container.appendChild(heading);
       list = document.createElement("ul");
-      list.className = "pub-list";
+      list.className = "entry-list";
       container.appendChild(list);
     }
+    list.appendChild(renderItem(entry));
+  });
 
+  return container;
+}
+
+/*
+ * Onglet "International Publications" :
+ * titre en gras, auteurs, revue en italique, et bouton déroulant
+ * "Abstract" qui affiche le résumé sur fond grisé.
+ */
+function buildPublications(publications) {
+  return buildYearGroups(publications, (pub) => {
     const item = document.createElement("li");
-    item.className = "pub-item";
+    item.className = "entry-item";
 
     const title = document.createElement("p");
-    title.className = "pub-title";
+    title.className = "entry-title";
     title.textContent = pub.title;
 
-    const authors = document.createElement("p");
-    authors.className = "pub-authors";
-    authors.textContent = pub.authors;
-
-    // Revue : affichée en gras et en italique (voir css/style.css)
+    // Revue : affichée en italique (voir css/style.css)
     const journal = document.createElement("p");
-    journal.className = "pub-journal";
+    journal.className = "entry-venue";
     journal.textContent = pub.journal;
 
     // Bouton déroulant "Abstract" et son contenu masqué par défaut
     const abstractButton = document.createElement("button");
     abstractButton.type = "button";
-    abstractButton.className = "pub-abstract-button";
+    abstractButton.className = "entry-abstract-button";
     abstractButton.textContent = "Abstract";
     abstractButton.setAttribute("aria-expanded", "false");
 
     const abstract = document.createElement("div");
-    abstract.className = "pub-abstract";
+    abstract.className = "entry-abstract";
     abstract.textContent = pub.abstract;
     abstract.hidden = true;
 
@@ -177,12 +215,46 @@ function buildPublications(publications) {
     });
 
     item.appendChild(title);
-    item.appendChild(authors);
+    item.appendChild(buildAuthors(pub.authors));
     item.appendChild(journal);
     item.appendChild(abstractButton);
     item.appendChild(abstract);
-    list.appendChild(item);
+    return item;
   });
+}
 
-  return container;
+/*
+ * Onglet "Conference Communications" :
+ * titre en gras, auteurs (avec surlignage possible d'un auteur),
+ * conférence en italique, et mention "Invited" uniquement si
+ * invited = "true" dans js/data.js.
+ */
+function buildConferences(conferences) {
+  return buildYearGroups(conferences, (conf) => {
+    const item = document.createElement("li");
+    item.className = "entry-item";
+
+    const title = document.createElement("p");
+    title.className = "entry-title";
+    title.textContent = conf.title;
+
+    // Conférence : affichée en italique (voir css/style.css)
+    const venue = document.createElement("p");
+    venue.className = "entry-venue";
+    venue.textContent = conf.conference;
+
+    item.appendChild(title);
+    item.appendChild(buildAuthors(conf.authors, conf.highlightedAuthor));
+    item.appendChild(venue);
+
+    // "Invited" affiché uniquement si invited = "true" dans les données
+    if (String(conf.invited) === "true") {
+      const invited = document.createElement("span");
+      invited.className = "entry-invited";
+      invited.textContent = "Invited";
+      item.appendChild(invited);
+    }
+
+    return item;
+  });
 }

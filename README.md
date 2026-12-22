@@ -31,12 +31,16 @@ Dans l'ordre d'affichage :
    `assets/images/profile.svg` par votre photo.
 2. **Citation** : texte en italique justifié, entre deux guillemets
    noirs, chacun sur sa propre ligne (section `about`).
-3. **Box à onglets** : section `tabs` de `js/config.js`.
-   - L'onglet **International Publications** est construit depuis
-     `js/data.js` : publications classées par année, avec titre,
-     auteurs, revue (en gras et italique) et bouton « Abstract »
-     pour afficher le résumé.
-   - Les autres onglets utilisent `label` + `content`.
+3. **Box à onglets** : section `tabs` de `js/config.js`, construite
+   depuis les collections de `js/data.js`. Les entrées sont classées
+   par année, chaque année étant soulignée d'une ligne noire :
+   - **International Publications** (`publications`) : titre en gras,
+     auteurs, revue en italique, bouton « Abstract » affichant le
+     résumé sur fond grisé.
+   - **Conference Communications** (`conferences`) : titre en gras,
+     auteurs (un auteur surlignable en gras via `highlightedAuthor`),
+     conférence en italique, mention « Invited » affichée uniquement
+     si `invited = "true"`.
 
 ## Structure des dossiers
 
@@ -46,7 +50,7 @@ Dans l'ordre d'affichage :
 │   └── style.css       # Mise en page et design
 ├── js/
 │   ├── config.js       # ⭐ Configuration : textes, couleurs, onglets
-│   ├── data.js         # ⭐ Données : publications...
+│   ├── data.js         # ⭐ Données : publications, communications...
 │   └── main.js         # Application automatique config + données
 └── assets/
     ├── images/         # Vos images (logo, photo de profil...)

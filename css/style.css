@@ -176,45 +176,60 @@ body {
   padding: 1.5rem;
 }
 
-/* ---- Publications (onglet "International Publications") ---- */
+/* ---- Listes d'entrées (onglets Publications et Communications) ----
+   Classes partagées par les deux listes, générées dans js/main.js. */
 
-/* Titre d'une année de publication */
-.pub-year {
+/* Titre d'une année, souligné d'une ligne noire sur toute la
+   largeur du contenu de la box */
+.entry-year {
   font-size: 1.5rem;
   margin: 1.5rem 0 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #000000;
 }
 
-.pub-year:first-child {
+.entry-year:first-child {
   margin-top: 0;
 }
 
-.pub-list {
+.entry-list {
   list-style: none;
 }
 
-.pub-item {
+.entry-item {
   margin-bottom: 1.5rem;
 }
 
-/* Titre de la publication : en gras */
-.pub-title {
+/* Titre de l'entrée : en gras */
+.entry-title {
   font-weight: bold;
 }
 
 /* Auteurs */
-.pub-authors {
+.entry-authors {
   margin-top: 0.25rem;
 }
 
-/* Revue : en gras ET en italique */
-.pub-journal {
+/* Auteur surligné (option "highlightedAuthor" dans js/data.js) */
+.author-highlight {
   font-weight: bold;
+}
+
+/* Revue ou conférence : en italique, NON en gras */
+.entry-venue {
   font-style: italic;
   margin-top: 0.25rem;
 }
 
+/* Mention "Invited" (uniquement si invited = "true" dans js/data.js) */
+.entry-invited {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-weight: bold;
+}
+
 /* Bouton déroulant "Abstract" */
-.pub-abstract-button {
+.entry-abstract-button {
   margin-top: 0.5rem;
   padding: 0.25rem 0.75rem;
   border: 1px solid #000000;
@@ -224,14 +239,17 @@ body {
   cursor: pointer;
 }
 
-.pub-abstract-button:hover {
+.entry-abstract-button:hover {
   background-color: #000000;
   color: #ffffff;
 }
 
-/* Texte complémentaire affiché par le bouton "Abstract" */
-.pub-abstract {
+/* Texte complémentaire "Abstract" : environnement au fond grisé */
+.entry-abstract {
   margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  background-color: #f3f4f6; /* fond grisé */
+  border-radius: 4px;
 }
 
 /* ---- Pied de page ---- */
