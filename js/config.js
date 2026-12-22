@@ -15,13 +15,13 @@ const SITE_CONFIG = {
   /* ---------- Informations générales ---------- */
 
   // Titre du site : il apparaît dans l'onglet du navigateur.
-  siteTitle: "Mon premier site",
+  siteTitle: "Damien Rinnert - Research Activities",
 
   // Description du site : elle apparaît dans l'onglet du navigateur.
-  siteDescription: "La description de mon premier site",
+  siteDescription: "Research Activities of Dr. Damien Rinnert",
 
   // Votre nom : il est affiché dans le pied de page.
-  author: "Votre nom",
+  author: "Damien Rinnert",
 
 
   /* ---------- Couleurs ----------
@@ -39,10 +39,10 @@ const SITE_CONFIG = {
   /* ---------- Bandeau de présentation ---------- */
 
   intro: {
-    name: "Mon nom",                 // Votre nom, affiché en gras
-    position: "My position",         // Votre fonction, texte normal
-    institution: "Mon institution",  // Votre institution, sous la fonction
-    email: "contact@exemple.com",    // E-mail de contact (ligne cliquable)
+    name: "Damien RINNERT",                 // Votre nom, affiché en gras
+    position: "Ph. D. in Physics",         // Votre fonction, texte normal
+    institution: "École Centrale Lyon",  // Votre institution, sous la fonction
+    email: "damien.rinnert@gmail.com",    // E-mail de contact (ligne cliquable)
     // Photo de profil (à droite) : remplacez le fichier
     // assets/images/profile.svg par votre photo (JPG, PNG...)
     // et mettez son chemin ici.
@@ -55,7 +55,7 @@ const SITE_CONFIG = {
      guillemets. (Les guillemets sont ajoutés automatiquement.) */
 
   about: {
-    content: "Votre citation ici : une phrase courte qui vous ressemble.",
+    content: "My research focuses on the control of upconversion in lanthanide-doped materials with photonic structures. I explore this thematic combining numerical modelling and simulations, nanofabrications and optical characterizations.",
   },
 
 
@@ -89,6 +89,6 @@ const SITE_CONFIG = {
 
 
   footer: {
-    text: "Première version de mon site", // Phrase affichée dans le pied de page
+    text: "Research Activities", // Phrase affichée dans le pied de page
   },
 };
