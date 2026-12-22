@@ -22,8 +22,7 @@ const SITE_DATA = {
        journal      : revue (affichée en italique)
        journal_link : lien vers la publication sur le site de la revue
                       (texte du lien : "Journal Publication")
-       "pre-print"  : lien vers la prépublication. La clé est écrite
-                      entre guillemets à cause du tiret. Laissez ""
+       pre_print    : lien vers la prépublication. Laissez ""
                       pour masquer le lien "Pre-print".
        abstract     : texte complémentaire, affiché sur fond grisé en
                       cliquant sur le bouton "Abstract" */
@@ -35,7 +34,7 @@ const SITE_DATA = {
       authors: "Prénom Nom, Prénom Nom",
       journal: "Nom de la revue",
       journal_link: "https://example.com/article-1",
-      "pre-print": "https://example.com/preprint-1",
+      pre_print: "https://example.com/preprint-1",
       abstract: "Résumé de la publication 1 : contexte, méthode, résultats...",
     },
     {
@@ -44,7 +43,7 @@ const SITE_DATA = {
       authors: "Prénom Nom",
       journal: "Nom de la revue",
       journal_link: "https://example.com/article-2",
-      "pre-print": "", // vide : le lien "Pre-print" ne s'affichera pas
+      pre_print: "", // vide : le lien "Pre-print" ne s'affichera pas
       abstract: "Résumé de la publication 2 : contexte, méthode, résultats...",
     },
     // Ajoutez vos publications ici...

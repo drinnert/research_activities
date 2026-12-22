@@ -228,8 +228,8 @@ function buildPublications(publications) {
     if (pub.journal_link) {
       links.appendChild(buildLink(pub.journal_link, "Journal Publication"));
     }
-    if (pub["pre-print"]) {
-      links.appendChild(buildLink(pub["pre-print"], "Pre-print"));
+    if (pub.pre_print) {
+      links.appendChild(buildLink(pub.pre_print, "Pre-print"));
     }
 
     // Bouton déroulant "Abstract" et son contenu masqué par défaut

@@ -36,7 +36,7 @@ Dans l'ordre d'affichage :
    par année, chaque année étant soulignée d'une ligne noire :
    - **International Publications** (`publications`) : titre en gras,
      auteurs, revue en italique, liens « Journal Publication »
-     (`journal_link`) et « Pre-print » (masqué si `pre-print` est
+     (`journal_link`) et « Pre-print » (masqué si `pre_print` est
      vide), bouton « Abstract » affichant le résumé sur fond grisé.
    - **Conference Communications** (`conferences`) : note en italique
      en haut de la liste (champ `note` de l'onglet), titre en gras,
