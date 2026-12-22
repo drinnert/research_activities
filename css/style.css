@@ -200,6 +200,12 @@ body {
   margin-bottom: 1.5rem;
 }
 
+/* Note explicative en italique au-dessus d'une liste d'entrées */
+.entry-note {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
 /* Titre de l'entrée : en gras */
 .entry-title {
   font-weight: bold;

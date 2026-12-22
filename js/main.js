@@ -77,7 +77,8 @@ document.addEventListener("DOMContentLoaded", () => {
  * Trois formes d'onglet dans config.tabs :
  * - { label, content }                  : contenu texte simple
  * - { label, type: "publications" }     : liste depuis SITE_DATA.publications
- * - { label, type: "conferences" }      : liste depuis SITE_DATA.conferences
+ * - { label, type: "conferences", note } : liste depuis
+ *   SITE_DATA.conferences, avec une note en italique optionnelle
  */
 function buildTabs(tabs) {
   const box = document.getElementById("tabs-box");
@@ -100,6 +101,13 @@ function buildTabs(tabs) {
     if (tab.type === "publications") {
       panel.appendChild(buildPublications(SITE_DATA.publications));
     } else if (tab.type === "conferences") {
+      // Note optionnelle en italique au-dessus de la liste
+      if (tab.note) {
+        const note = document.createElement("p");
+        note.className = "entry-note";
+        note.textContent = tab.note;
+        panel.appendChild(note);
+      }
       panel.appendChild(buildConferences(SITE_DATA.conferences));
     } else {
       panel.textContent = tab.content;

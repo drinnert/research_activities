@@ -68,16 +68,23 @@ const SITE_CONFIG = {
        { label: "Titre", type: "publications" }
          -> liste des publications (SITE_DATA.publications de js/data.js).
 
-       { label: "Titre", type: "conferences" }
+       { label: "Titre", type: "conferences", note: "Texte" }
          -> liste des communications en conférence
             (SITE_DATA.conferences de js/data.js).
+         "note" est OPTIONNEL : une mention en italique affichée
+         au-dessus de la liste.
 
      Ajoutez, supprimez ou réordonnez des entrées pour modifier les
      onglets. Le premier onglet de la liste est actif au chargement. */
 
   tabs: [
     { label: "International Publications", type: "publications" },
-    { label: "Conference Communications", type: "conferences" },
+    {
+      label: "Conference Communications",
+      type: "conferences",
+      // Mention en italique au-dessus de la liste (optionnel)
+      note: "The person who presented the research is underlined.",
+    },
   ],
 
 

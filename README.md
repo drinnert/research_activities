@@ -37,7 +37,8 @@ Dans l'ordre d'affichage :
    - **International Publications** (`publications`) : titre en gras,
      auteurs, revue en italique, bouton « Abstract » affichant le
      résumé sur fond grisé.
-   - **Conference Communications** (`conferences`) : titre en gras,
+   - **Conference Communications** (`conferences`) : note en italique
+     en haut de la liste (champ `note` de l'onglet), titre en gras,
      auteurs (un auteur surlignable, souligné, via `highlightedAuthor`),
      conférence en italique, mention « Invited » affichée uniquement
      si `invited = "true"`.
