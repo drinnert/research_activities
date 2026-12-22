@@ -48,8 +48,8 @@ const SITE_DATA = {
        title             : titre de la communication (affiché en gras)
        authors           : auteurs (noms séparés par des virgules)
        highlightedAuthor : OPTIONNEL. Nom exact d'un auteur à surligner
-                           en gras. Ommettez la ligne pour n'en surligner
-                           aucun.
+                           (souligné). Ommettez la ligne pour n'en
+                           surligner aucun.
        conference        : intitulé de la conférence (affiché en italique)
        invited           : "true" affiche le texte "Invited",
                            "false" le masque */

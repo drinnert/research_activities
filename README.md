@@ -38,7 +38,7 @@ Dans l'ordre d'affichage :
      auteurs, revue en italique, bouton « Abstract » affichant le
      résumé sur fond grisé.
    - **Conference Communications** (`conferences`) : titre en gras,
-     auteurs (un auteur surlignable en gras via `highlightedAuthor`),
+     auteurs (un auteur surlignable, souligné, via `highlightedAuthor`),
      conférence en italique, mention « Invited » affichée uniquement
      si `invited = "true"`.
 

@@ -210,9 +210,10 @@ body {
   margin-top: 0.25rem;
 }
 
-/* Auteur surligné (option "highlightedAuthor" dans js/data.js) */
+/* Auteur surligné (option "highlightedAuthor" dans js/data.js) :
+   souligné plutôt que mis en gras */
 .author-highlight {
-  font-weight: bold;
+  text-decoration: underline;
 }
 
 /* Revue ou conférence : en italique, NON en gras */

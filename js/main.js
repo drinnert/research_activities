@@ -127,7 +127,7 @@ function buildTabs(tabs) {
  * Construit la ligne des auteurs à partir d'une chaîne
  * "Prénom Nom, Prénom Nom".
  * Si "highlighted" est fourni, l'auteur dont le nom correspond
- * exactement est surligné en gras.
+ * exactement est surligné (souligné).
  */
 function buildAuthors(authors, highlighted) {
   const p = document.createElement("p");
