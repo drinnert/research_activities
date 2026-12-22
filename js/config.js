@@ -13,7 +13,7 @@ const SITE_CONFIG = {
 
   /* ---------- Informations générales ---------- */
 
-  // Titre du site : il apparaît dans l'onglet du navigateur et dans l'en-tête.
+  // Titre du site : il apparaît dans l'onglet du navigateur.
   siteTitle: "Mon premier site",
 
   // Description du site : elle apparaît dans l'onglet du navigateur.
@@ -24,31 +24,52 @@ const SITE_CONFIG = {
 
 
   /* ---------- Couleurs ----------
-     Utilisez des codes hexadécimaux, par exemple "#2563eb" (bleu). */
+     Style sobre : noir et blanc.
+     Codes hexadécimaux : "#000000" = noir, "#ffffff" = blanc. */
 
   colors: {
-    primary: "#2563eb",      // Couleur principale : boutons, liens, accents
-    primaryDark: "#1e40af",  // Variante sombre : survol des boutons
-    text: "#1f2937",         // Couleur du texte principal
+    primary: "#000000",      // Noir : accents et onglet actif
+    primaryDark: "#333333",  // Noir légèrement adouci
+    text: "#000000",         // Couleur du texte principal
     background: "#ffffff",   // Couleur de fond de la page
   },
 
 
-  /* ---------- Contenu de la page d'accueil ---------- */
+  /* ---------- Bandeau de présentation ---------- */
 
-  hero: {
-    title: "Bienvenue sur mon site",          // Grand titre de la page
-    subtitle: "Une phrase courte pour présenter votre site.", // Sous-titre
-    buttonLabel: "En savoir plus",            // Texte du bouton
-    buttonLink: "#propos",                    // Destination du bouton (# = section de la page)
+  intro: {
+    name: "Mon nom",                 // Votre nom, affiché en gras
+    position: "My position",         // Votre fonction, texte normal
+    // Photo de profil (à droite) : remplacez le fichier
+    // assets/images/profile.svg par votre photo (JPG, PNG...)
+    // et mettez son chemin ici.
+    photo: "assets/images/profile.svg",
   },
 
+
+  /* ---------- Box à onglets ----------
+     Chaque entrée décrit UN onglet :
+       label   : le titre de l'onglet (bouton dans l'en-tête de la box)
+       content : le contenu affiché quand l'onglet est sélectionné
+     Ajoutez, supprimez ou réordonnez des entrées pour modifier les onglets.
+     Le premier onglet de la liste est actif au chargement de la page. */
+
+  tabs: [
+    { label: "Accueil", content: "Contenu de l'onglet Accueil." },
+    { label: "Projets", content: "Contenu de l'onglet Projets." },
+    { label: "Contact", content: "Contenu de l'onglet Contact." },
+  ],
+
+
+  /* ---------- Section « À propos » ---------- */
+
   about: {
-    title: "À propos",                        // Titre de la section
+    title: "À propos",               // Titre de la section
     content: "Présentez-vous ici : qui vous êtes, ce que vous faites, ce qui vous passionne...",
   },
 
+
   footer: {
-    text: "Première version de mon site",     // Phrase affichée dans le pied de page
+    text: "Première version de mon site", // Phrase affichée dans le pied de page
   },
 };

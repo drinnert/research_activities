@@ -1,6 +1,7 @@
 # Mon premier site web
 
 Site personnel simple et facile à configurer.
+Style sobre : noir et blanc, police Helvetica.
 
 ## Voir le site
 
@@ -17,6 +18,15 @@ Tout se passe dans **`js/config.js`** :
 
 Chaque variable est expliquée par un commentaire en français.
 
+## Les sections de la page
+
+- **Bandeau de présentation** : nom, fonction et photo de profil
+  (section `intro` de la config). Remplacez
+  `assets/images/profile.svg` par votre photo.
+- **Box à onglets** : section `tabs` de la config. Chaque entrée ajoute
+  un onglet avec son titre (`label`) et son contenu (`content`).
+- **À propos** : section `about` de la config.
+
 ## Structure des dossiers
 
 ```
@@ -24,16 +34,17 @@ Chaque variable est expliquée par un commentaire en français.
 ├── css/
 │   └── style.css       # Mise en page et design
 ├── js/
-│   ├── config.js       # ⭐ Configuration : textes et couleurs
+│   ├── config.js       # ⭐ Configuration : textes, couleurs, onglets
 │   └── main.js         # Application automatique de la configuration
 └── assets/
-    ├── images/         # Vos images (logo, photos...)
+    ├── images/         # Vos images (logo, photo de profil...)
     └── videos/         # Vos vidéos...
 ```
 
 ## Comment ça fonctionne ?
 
 `index.html` contient des emplacements marqués avec des attributs
-`data-config="..."`. Au chargement, `js/main.js` remplit ces emplacements
-avec les valeurs de `js/config.js`. Modifier une variable met donc à jour
-toute la page.
+`data-config="..."` (texte) ou `data-config-src="..."` (images). Au
+chargement, `js/main.js` remplit ces emplacements avec les valeurs de
+`js/config.js` et construit la box à onglets. Modifier une variable met
+donc à jour toute la page.
