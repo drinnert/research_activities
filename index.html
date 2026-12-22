@@ -18,7 +18,7 @@
     <!-- ==================== BANDEAU DE PRÉSENTATION ====================
          Fond blanc, séparé du reste par une ligne noire à la largeur du
          contenu (pas toute la largeur de l'écran).
-         À gauche : nom (en gras) et fonction (texte normal).
+         À gauche : nom (en gras), fonction, institution et e-mail.
          À droite : photo de profil.
          Textes et photo modifiables dans js/config.js (section "intro"). -->
     <section class="hero">
@@ -26,6 +26,10 @@
         <div>
           <h1 class="intro-name" data-config="intro.name"></h1>
           <p class="intro-position" data-config="intro.position"></p>
+          <p class="intro-institution" data-config="intro.institution"></p>
+          <p class="intro-email">
+            <a data-config-mailto="intro.email"></a>
+          </p>
         </div>
         <img class="intro-photo" data-config-src="intro.photo" alt="Photo de profil">
       </div>
@@ -38,15 +42,16 @@
     <section class="citation-section">
       <div class="container">
         <blockquote class="citation">
-          <span class="citation-mark" aria-hidden="true">“</span>
+          <span class="citation-mark citation-open" aria-hidden="true">“</span>
           <p class="citation-text" data-config="about.content"></p>
-          <span class="citation-mark" aria-hidden="true">”</span>
+          <span class="citation-mark citation-close" aria-hidden="true">”</span>
         </blockquote>
       </div>
     </section>
 
     <!-- ==================== BOX À ONGLETS ====================
-         Générée automatiquement depuis js/config.js (section "tabs"). -->
+         Générée automatiquement depuis js/config.js (section "tabs").
+         L'onglet "publications" est construit depuis js/data.js. -->
     <section class="tabs-section">
       <div class="container">
         <div class="tabs-box" id="tabs-box"></div>
@@ -66,8 +71,10 @@
     </div>
   </footer>
 
-  <!-- La configuration est chargée EN PREMIER, puis son application -->
+  <!-- La configuration et les données sont chargées EN PREMIER,
+       puis leur application à la page -->
   <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
