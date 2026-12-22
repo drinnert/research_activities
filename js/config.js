@@ -6,7 +6,8 @@
    2. Enregistrez le fichier.
    3. Ouvrez index.html dans votre navigateur : le site se met à jour.
 
-   Pour une simple personnalisation, ne touchez PAS aux autres fichiers.
+   Pour les TEXTES et les COULEURS, ne touchez pas aux autres fichiers.
+   Pour les DONNÉES (publications...), voir js/data.js.
    ========================================================================== */
 
 const SITE_CONFIG = {
@@ -40,6 +41,8 @@ const SITE_CONFIG = {
   intro: {
     name: "Mon nom",                 // Votre nom, affiché en gras
     position: "My position",         // Votre fonction, texte normal
+    institution: "Mon institution",  // Votre institution, sous la fonction
+    email: "contact@exemple.com",    // E-mail de contact (ligne cliquable)
     // Photo de profil (à droite) : remplacez le fichier
     // assets/images/profile.svg par votre photo (JPG, PNG...)
     // et mettez son chemin ici.
@@ -48,8 +51,8 @@ const SITE_CONFIG = {
 
 
   /* ---------- Citation ----------
-     Texte de la citation, affiché en italique entre deux guillemets.
-     (Les guillemets eux-mêmes sont ajoutés automatiquement par la page.) */
+     Texte de la citation, affiché en italique justifié entre deux
+     guillemets. (Les guillemets sont ajoutés automatiquement.) */
 
   about: {
     content: "Votre citation ici : une phrase courte qui vous ressemble.",
@@ -57,14 +60,20 @@ const SITE_CONFIG = {
 
 
   /* ---------- Box à onglets ----------
-     Chaque entrée décrit UN onglet :
-       label   : le titre de l'onglet (bouton dans l'en-tête de la box)
-       content : le contenu affiché quand l'onglet est sélectionné
-     Ajoutez, supprimez ou réordonnez des entrées pour modifier les onglets.
-     Le premier onglet de la liste est actif au chargement de la page. */
+     Deux formes d'entrée possible :
+
+       { label: "Titre", content: "Texte du panneau" }
+         -> onglet avec un contenu texte simple.
+
+       { label: "Titre", type: "publications" }
+         -> onglet dont le contenu est la liste des publications,
+            construite automatiquement depuis js/data.js.
+
+     Ajoutez, supprimez ou réordonnez des entrées pour modifier les
+     onglets. Le premier onglet de la liste est actif au chargement. */
 
   tabs: [
-    { label: "Accueil", content: "Contenu de l'onglet Accueil." },
+    { label: "International Publications", type: "publications" },
     { label: "Projets", content: "Contenu de l'onglet Projets." },
     { label: "Contact", content: "Contenu de l'onglet Contact." },
   ],

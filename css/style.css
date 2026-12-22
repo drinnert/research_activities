@@ -68,6 +68,20 @@ body {
   margin-top: 0.5rem;
 }
 
+/* Institution : ligne sous la fonction */
+.intro-institution {
+  margin-top: 0.5rem;
+}
+
+/* E-mail de contact : ligne cliquable sous l'institution */
+.intro-email {
+  margin-top: 0.25rem;
+}
+
+.intro-email a {
+  color: #000000;
+}
+
 /* Photo de profil : cercle à droite */
 .intro-photo {
   width: 200px;
@@ -160,6 +174,64 @@ body {
 /* Contenu de l'onglet sélectionné */
 .tab-panel {
   padding: 1.5rem;
+}
+
+/* ---- Publications (onglet "International Publications") ---- */
+
+/* Titre d'une année de publication */
+.pub-year {
+  font-size: 1.5rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.pub-year:first-child {
+  margin-top: 0;
+}
+
+.pub-list {
+  list-style: none;
+}
+
+.pub-item {
+  margin-bottom: 1.5rem;
+}
+
+/* Titre de la publication : en gras */
+.pub-title {
+  font-weight: bold;
+}
+
+/* Auteurs */
+.pub-authors {
+  margin-top: 0.25rem;
+}
+
+/* Revue : en gras ET en italique */
+.pub-journal {
+  font-weight: bold;
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+
+/* Bouton déroulant "Abstract" */
+.pub-abstract-button {
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.pub-abstract-button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Texte complémentaire affiché par le bouton "Abstract" */
+.pub-abstract {
+  margin-top: 0.5rem;
 }
 
 /* ---- Pied de page ---- */
