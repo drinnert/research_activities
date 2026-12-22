@@ -16,6 +16,8 @@
   <main>
 
     <!-- ==================== BANDEAU DE PRÉSENTATION ====================
+         Fond blanc, séparé du reste par une ligne noire à la largeur du
+         contenu (pas toute la largeur de l'écran).
          À gauche : nom (en gras) et fonction (texte normal).
          À droite : photo de profil.
          Textes et photo modifiables dans js/config.js (section "intro"). -->
@@ -29,19 +31,25 @@
       </div>
     </section>
 
+    <!-- ==================== CITATION ====================
+         Texte modifiable dans js/config.js (section "about").
+         Les symboles de guillemets sont des éléments de design,
+         pas du texte de configuration. -->
+    <section class="citation-section">
+      <div class="container">
+        <blockquote class="citation">
+          <span class="citation-mark" aria-hidden="true">“</span>
+          <p class="citation-text" data-config="about.content"></p>
+          <span class="citation-mark" aria-hidden="true">”</span>
+        </blockquote>
+      </div>
+    </section>
+
     <!-- ==================== BOX À ONGLETS ====================
          Générée automatiquement depuis js/config.js (section "tabs"). -->
     <section class="tabs-section">
       <div class="container">
         <div class="tabs-box" id="tabs-box"></div>
-      </div>
-    </section>
-
-    <!-- ==================== SECTION « À PROPOS » ==================== -->
-    <section id="propos" class="about">
-      <div class="container">
-        <h2 data-config="about.title"></h2>
-        <p data-config="about.content"></p>
       </div>
     </section>
 
