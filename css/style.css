@@ -91,18 +91,9 @@ body {
   gap: 1rem;
 }
 
-/* Symboles de guillemets : noirs, épais, en italique,
-   entourés d'un cercle arrondi (bordure noire) */
+/* Symboles de guillemets : noirs, épais et en italique */
 .citation-mark {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 3.5rem;
-  height: 3.5rem;
-  border: 2px solid #000000;
-  border-radius: 50%; /* symbole arrondi : cercle */
-  background-color: #ffffff;
-  font-size: 2rem;
+  font-size: 4rem;
   font-weight: bold;
   font-style: italic;
   line-height: 1;
@@ -195,9 +186,7 @@ body {
   }
 
   .citation-mark {
-    width: 2.5rem;
-    height: 2.5rem;
-    font-size: 1.5rem;
+    font-size: 2.5rem;
   }
 
   .citation-text {
