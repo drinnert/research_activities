@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Responsive : la page s'adapte aux mobiles, tablettes et ordinateurs -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Description du site">
+  <title>Mon premier site</title>
+
+  <!-- Apparence du site et logo (favori) dans l'onglet du navigateur -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ==================== EN-TÊTE ==================== -->
+  <header class="header">
+    <div class="container header-content">
+      <!-- Logo : remplacez le fichier assets/images/logo.svg par le vôtre -->
+      <img src="assets/images/logo.svg" alt="Logo du site" class="logo">
+      <!-- Le nom du site est injecté automatiquement depuis js/config.js -->
+      <span class="site-name" data-config="siteTitle"></span>
+    </div>
+  </header>
+
+  <!-- ==================== CONTENU PRINCIPAL ==================== -->
+  <main>
+
+    <!-- Section principale (hero) : le premier écran visible -->
+    <section class="hero">
+      <div class="container">
+        <h1 data-config="hero.title"></h1>
+        <p data-config="hero.subtitle"></p>
+        <!-- Le lien et le texte du bouton viennent aussi de js/config.js -->
+        <a class="button" data-config-link="hero.buttonLink">
+          <span data-config="hero.buttonLabel"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section « À propos » : la destination du bouton -->
+    <section id="propos" class="about">
+      <div class="container">
+        <h2 data-config="about.title"></h2>
+        <p data-config="about.content"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== PIED DE PAGE ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span data-config-year></span>
+        <span data-config="author"></span>
+        — <span data-config="footer.text"></span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- La configuration est chargée EN PREMIER, puis son application -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

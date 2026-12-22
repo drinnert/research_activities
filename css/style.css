@@ -1,0 +1,124 @@
+/* ==========================================================================
+   FEUILLE DE STYLE DU SITE
+   ==========================================================================
+   Pour changer les COULEURS, ne modifiez pas ce fichier : elles sont
+   définies dans js/config.js (section "Couleurs").
+   Ce fichier contient la mise en page et le design. Les commentaires
+   vous expliquent chaque bloc.
+   ========================================================================== */
+
+/* ---- Variables CSS ----
+   Valeurs par défaut. Elles sont remplacées automatiquement par les
+   couleurs de js/config.js au chargement de la page (voir js/main.js). */
+:root {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1e40af;
+  --color-text: #1f2937;
+  --color-background: #ffffff;
+}
+
+/* ---- Réinitialisation : élimine les marges native des navigateurs ---- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  line-height: 1.6;
+}
+
+/* Conteneur central : limite la largeur du contenu sur grand écran */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* ---- En-tête ---- */
+.header {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding: 1rem 0;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+}
+
+.site-name {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* ---- Section principale (hero) ---- */
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  background-color: #f3f4f6; /* gris très clair */
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+/* Bouton d'appel à l'action */
+.button {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* ---- Section « À propos » ---- */
+.about {
+  padding: 3rem 0;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+}
+
+/* ---- Pied de page ---- */
+.footer {
+  background-color: #f3f4f6;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}
+
+/* ---- Petite taille d'écran (mobile) ---- */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
