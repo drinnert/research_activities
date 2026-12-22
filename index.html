@@ -13,32 +13,31 @@
 </head>
 <body>
 
-  <!-- ==================== EN-TÊTE ==================== -->
-  <header class="header">
-    <div class="container header-content">
-      <!-- Logo : remplacez le fichier assets/images/logo.svg par le vôtre -->
-      <img src="assets/images/logo.svg" alt="Logo du site" class="logo">
-      <!-- Le nom du site est injecté automatiquement depuis js/config.js -->
-      <span class="site-name" data-config="siteTitle"></span>
-    </div>
-  </header>
-
-  <!-- ==================== CONTENU PRINCIPAL ==================== -->
   <main>
 
-    <!-- Section principale (hero) : le premier écran visible -->
+    <!-- ==================== BANDEAU DE PRÉSENTATION ====================
+         À gauche : nom (en gras) et fonction (texte normal).
+         À droite : photo de profil.
+         Textes et photo modifiables dans js/config.js (section "intro"). -->
     <section class="hero">
-      <div class="container">
-        <h1 data-config="hero.title"></h1>
-        <p data-config="hero.subtitle"></p>
-        <!-- Le lien et le texte du bouton viennent aussi de js/config.js -->
-        <a class="button" data-config-link="hero.buttonLink">
-          <span data-config="hero.buttonLabel"></span>
-        </a>
+      <div class="container intro-content">
+        <div>
+          <h1 class="intro-name" data-config="intro.name"></h1>
+          <p class="intro-position" data-config="intro.position"></p>
+        </div>
+        <img class="intro-photo" data-config-src="intro.photo" alt="Photo de profil">
       </div>
     </section>
 
-    <!-- Section « À propos » : la destination du bouton -->
+    <!-- ==================== BOX À ONGLETS ====================
+         Générée automatiquement depuis js/config.js (section "tabs"). -->
+    <section class="tabs-section">
+      <div class="container">
+        <div class="tabs-box" id="tabs-box"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION « À PROPOS » ==================== -->
     <section id="propos" class="about">
       <div class="container">
         <h2 data-config="about.title"></h2>

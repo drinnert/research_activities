@@ -1,6 +1,7 @@
 /* ==========================================================================
    FEUILLE DE STYLE DU SITE
    ==========================================================================
+   Style sobre : noir et blanc, police Helvetica.
    Pour changer les COULEURS, ne modifiez pas ce fichier : elles sont
    définies dans js/config.js (section "Couleurs").
    Ce fichier contient la mise en page et le design. Les commentaires
@@ -11,13 +12,13 @@
    Valeurs par défaut. Elles sont remplacées automatiquement par les
    couleurs de js/config.js au chargement de la page (voir js/main.js). */
 :root {
-  --color-primary: #2563eb;
-  --color-primary-dark: #1e40af;
-  --color-text: #1f2937;
+  --color-primary: #000000;
+  --color-primary-dark: #333333;
+  --color-text: #000000;
   --color-background: #ffffff;
 }
 
-/* ---- Réinitialisation : élimine les marges native des navigateurs ---- */
+/* ---- Réinitialisation : élimine les marges natives des navigateurs ---- */
 * {
   margin: 0;
   padding: 0;
@@ -25,7 +26,7 @@
 }
 
 body {
-  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: Helvetica, Arial, sans-serif;
   color: var(--color-text);
   background-color: var(--color-background);
   line-height: 1.6;
@@ -38,70 +39,94 @@ body {
   padding: 0 1rem;
 }
 
-/* ---- En-tête ---- */
-.header {
-  background-color: var(--color-primary);
-  color: #ffffff;
-  padding: 1rem 0;
+/* ---- Bandeau de présentation ---- */
+.hero {
+  background-color: #f3f4f6; /* gris très clair */
+  padding: 4rem 0;
 }
 
-.header-content {
+.intro-content {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  justify-content: space-between;
+  gap: 2rem;
 }
 
-.logo {
-  width: 40px;
-  height: 40px;
-}
-
-.site-name {
-  font-size: 1.25rem;
-  font-weight: bold;
-}
-
-/* ---- Section principale (hero) ---- */
-.hero {
-  text-align: center;
-  padding: 4rem 0;
-  background-color: #f3f4f6; /* gris très clair */
-}
-
-.hero h1 {
+/* Nom : grand et en gras */
+.intro-name {
   font-size: 2.5rem;
-  margin-bottom: 1rem;
-}
-
-.hero p {
-  font-size: 1.25rem;
-  margin-bottom: 2rem;
-}
-
-/* Bouton d'appel à l'action */
-.button {
-  display: inline-block;
-  background-color: var(--color-primary);
-  color: #ffffff;
-  padding: 0.75rem 1.5rem;
-  border-radius: 6px;
-  text-decoration: none;
   font-weight: bold;
 }
 
-.button:hover {
-  background-color: var(--color-primary-dark);
+/* Fonction : texte normal, sous le nom */
+.intro-position {
+  font-size: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+/* Photo de profil : cercle à droite */
+.intro-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;   /* photo affichée en cercle */
+  object-fit: cover;    /* recadre la photo sans la déformer */
+  flex-shrink: 0;
+}
+
+/* ---- Box à onglets ---- */
+.tabs-section {
+  padding: 3rem 0;
+}
+
+.tabs-box {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Rangée des onglets (en-tête de la box) */
+.tabs-header {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #f3f4f6;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tab-button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  font: inherit;
+  color: #6b7280; /* gris : onglet inactif */
+  cursor: pointer;
+}
+
+.tab-button:hover {
+  color: #000000;
+}
+
+/* Onglet sélectionné : noir, gras, soulignement noir */
+.tab-button.active {
+  color: #000000;
+  font-weight: bold;
+  border-bottom-color: #000000;
+  background-color: #ffffff;
+}
+
+/* Contenu de l'onglet sélectionné */
+.tab-panel {
+  padding: 1.5rem;
 }
 
 /* ---- Section « À propos » ---- */
 .about {
-  padding: 3rem 0;
+  padding: 1rem 0 3rem;
 }
 
 .about h2 {
   font-size: 2rem;
   margin-bottom: 1rem;
-  color: var(--color-primary);
 }
 
 /* ---- Pied de page ---- */
@@ -109,16 +134,21 @@ body {
   background-color: #f3f4f6;
   text-align: center;
   padding: 1.5rem 0;
-  margin-top: 2rem;
 }
 
 /* ---- Petite taille d'écran (mobile) ---- */
 @media (max-width: 600px) {
-  .hero h1 {
+  /* Sur mobile, le texte et la photo passent l'un sous l'autre */
+  .intro-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-name {
     font-size: 1.75rem;
   }
 
-  .hero p {
+  .intro-position {
     font-size: 1rem;
   }
 }

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Photo de profil temporaire :
+       remplacez ce fichier par votre photo (JPG, PNG...)
+       et mettez son chemin dans js/config.js (section "intro", variable "photo"). -->
+  <defs>
+    <clipPath id="cercle">
+      <circle cx="100" cy="100" r="100"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cercle)">
+    <rect width="200" height="200" fill="#e5e7eb"/>
+    <circle cx="100" cy="78" r="38" fill="#9ca3af"/>
+    <ellipse cx="100" cy="185" rx="68" ry="58" fill="#9ca3af"/>
+  </g>
+</svg>
