@@ -41,7 +41,7 @@ body {
 
 /* ---- Bandeau de présentation ---- */
 .hero {
-  background-color: #f3f4f6; /* gris très clair */
+  background-color: #ffffff; /* bandeau blanc */
   padding: 4rem 0;
 }
 
@@ -50,6 +50,10 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
+  /* Ligne noire de séparation : elle suit la largeur du contenu
+     (1000 px maximum, centré), pas toute la largeur de l'écran */
+  border-bottom: 2px solid #000000;
+  padding-bottom: 2rem;
 }
 
 /* Nom : grand et en gras */
@@ -71,6 +75,34 @@ body {
   border-radius: 50%;   /* photo affichée en cercle */
   object-fit: cover;    /* recadre la photo sans la déformer */
   flex-shrink: 0;
+}
+
+/* ---- Citation ---- */
+.citation-section {
+  padding: 3rem 0;
+}
+
+/* Guillemet ouvrant à gauche, texte au centre, guillemet fermant à droite */
+.citation {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+/* Symboles de guillemets : noirs, épais et en italique */
+.citation-mark {
+  font-size: 4rem;
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1;
+  color: #000000;
+}
+
+/* Texte de la citation : italique, entre les deux guillemets */
+.citation-text {
+  flex: 1; /* le texte occupe l'espace entre les deux guillemets */
+  font-style: italic;
+  font-size: 1.25rem;
 }
 
 /* ---- Box à onglets ---- */
@@ -119,16 +151,6 @@ body {
   padding: 1.5rem;
 }
 
-/* ---- Section « À propos » ---- */
-.about {
-  padding: 1rem 0 3rem;
-}
-
-.about h2 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-}
-
 /* ---- Pied de page ---- */
 .footer {
   background-color: #f3f4f6;
@@ -149,6 +171,14 @@ body {
   }
 
   .intro-position {
+    font-size: 1rem;
+  }
+
+  .citation-mark {
+    font-size: 2.5rem;
+  }
+
+  .citation-text {
     font-size: 1rem;
   }
 }

@@ -20,12 +20,16 @@ Chaque variable est expliquée par un commentaire en français.
 
 ## Les sections de la page
 
-- **Bandeau de présentation** : nom, fonction et photo de profil
-  (section `intro` de la config). Remplacez
-  `assets/images/profile.svg` par votre photo.
-- **Box à onglets** : section `tabs` de la config. Chaque entrée ajoute
-  un onglet avec son titre (`label`) et son contenu (`content`).
-- **À propos** : section `about` de la config.
+Dans l'ordre d'affichage :
+
+1. **Bandeau de présentation** (fond blanc, séparé du reste par une
+   ligne noire à la largeur du contenu) : nom en gras, fonction et
+   photo de profil circulaire (section `intro` de la config).
+   Remplacez `assets/images/profile.svg` par votre photo.
+2. **Citation** : texte en italique entre deux guillemets noirs
+   (section `about`, variable `content`).
+3. **Box à onglets** : section `tabs` de la config. Chaque entrée ajoute
+   un onglet avec son titre (`label`) et son contenu (`content`).
 
 ## Structure des dossiers
 

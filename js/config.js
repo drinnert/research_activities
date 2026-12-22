@@ -47,6 +47,15 @@ const SITE_CONFIG = {
   },
 
 
+  /* ---------- Citation ----------
+     Texte de la citation, affiché en italique entre deux guillemets.
+     (Les guillemets eux-mêmes sont ajoutés automatiquement par la page.) */
+
+  about: {
+    content: "Votre citation ici : une phrase courte qui vous ressemble.",
+  },
+
+
   /* ---------- Box à onglets ----------
      Chaque entrée décrit UN onglet :
        label   : le titre de l'onglet (bouton dans l'en-tête de la box)
@@ -59,14 +68,6 @@ const SITE_CONFIG = {
     { label: "Projets", content: "Contenu de l'onglet Projets." },
     { label: "Contact", content: "Contenu de l'onglet Contact." },
   ],
-
-
-  /* ---------- Section « À propos » ---------- */
-
-  about: {
-    title: "À propos",               // Titre de la section
-    content: "Présentez-vous ici : qui vous êtes, ce que vous faites, ce qui vous passionne...",
-  },
 
 
   footer: {
