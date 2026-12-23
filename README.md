@@ -32,7 +32,8 @@ Dans l'ordre d'affichage :
 2. **Citation** : texte en italique justifié, entre deux guillemets
    noirs, chacun sur sa propre ligne (section `about`).
 3. **Box à onglets** : section `tabs` de `js/config.js`, construite
-   depuis les collections de `js/data.js`. Les entrées sont classées
+   depuis les collections de `js/data.js`. Le texte des onglets et
+   des résumés « Abstract » est justifié. Les entrées sont classées
    par année, chaque année étant soulignée d'une ligne noire :
    - **International Publications** (`publications`) : titre en gras,
      auteurs, revue en italique, liens « Journal Publication »
