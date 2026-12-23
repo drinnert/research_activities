@@ -82,6 +82,20 @@ body {
   color: #000000;
 }
 
+/* Liens externes (Google Scholar, ORCID) : sous l'e-mail */
+.intro-links {
+  margin-top: 0.25rem;
+}
+
+.intro-links a {
+  color: #000000;
+}
+
+.intro-links-separator {
+  margin: 0 0.5rem;
+  color: #6b7280;
+}
+
 /* Bouton téléchargement CV : sous l'e-mail */
 .intro-cv {
   margin-top: 0.75rem;
