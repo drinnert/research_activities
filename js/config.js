@@ -44,7 +44,7 @@ const SITE_CONFIG = {
     institution: "École Centrale Lyon",  // Votre institution, sous la fonction
     email: "damien.rinnert@gmail.com",    // E-mail de contact (ligne cliquable)
     // Texte du bouton de téléchargement du CV
-    cvButtonText: "Télécharger mon CV",
+    cvButtonText: "Download CV",
     // Photo de profil (à droite) : remplacez le fichier
     // assets/images/profile.svg par votre photo (JPG, PNG...)
     // et mettez son chemin ici.
