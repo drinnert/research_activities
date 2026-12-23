@@ -55,7 +55,7 @@ const SITE_CONFIG = {
      guillemets. (Les guillemets sont ajoutés automatiquement.) */
 
   about: {
-    content: "My research focuses on the control of upconversion in lanthanide-doped materials with photonic structures. I explore this thematic combining numerical modelling and simulations, nanofabrications and optical characterizations.",
+    content: "My research focuses on the control of upconversion in lanthanide-doped materials with photonic structures. I explore this thematic combining numerical modelling, nanofabrications and optical characterizations.",
   },
 
 
