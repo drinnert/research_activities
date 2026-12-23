@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 64 64"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="logo.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="4.51333"
+     inkscape:cx="51.292505"
+     inkscape:cy="77.658846"
+     inkscape:window-width="1920"
+     inkscape:window-height="1094"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <!-- Logo temporaire : remplacez ce fichier par votre propre logo
+       (même nom de fichier, ou modifiez le chemin dans index.html). -->
+  <path
+     d="m 23.556607,16.412208 a 8.4433883,8.4433883 0 1 1 16.886776,0 8.4433883,8.4433883 0 0 1 -16.886776,0 z M 32,4.0718719 A 12.340337,12.340337 0 1 0 32,28.752543 12.340337,12.340337 0 0 0 32,4.0718719 Z M 23.686511,35.247457 A 14.418709,14.418709 0 0 0 9.2678,49.666168 10.261964,10.261964 0 0 0 19.529761,59.928129 H 44.47023 A 10.261964,10.261964 0 0 0 54.7322,49.666168 14.418709,14.418709 0 0 0 40.31349,35.247457 Z M 13.164753,49.666168 A 10.52176,10.52176 0 0 1 23.686511,39.144405 H 40.31349 a 10.52176,10.52176 0 0 1 10.52176,10.521763 6.3650154,6.3650154 0 0 1 -6.36502,6.365018 H 19.529761 a 6.3650154,6.3650154 0 0 1 -6.365008,-6.365018 z"
+     id="path1"
+     style="overflow:hidden;fill:#000000;stroke-width:1" />
+</svg>
