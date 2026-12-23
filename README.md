@@ -42,8 +42,8 @@ Dans l'ordre d'affichage :
    - **Conference Communications** (`conferences`) : note en italique
      en haut de la liste (champ `note` de l'onglet), titre en gras,
      auteurs (un auteur surlignable, souligné, via `highlightedAuthor`),
-     conférence en italique, mention « Invited » affichée uniquement
-     si `invited = "true"`.
+     conférence en italique, type affiché en gras (`type`, ex.
+     « Poster », « Oral », « Invited Oral »).
 
 ## Structure des dossiers
 

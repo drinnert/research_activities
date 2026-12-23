@@ -31,7 +31,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "Multiwavelength UV Upconversion in Lanthanides Assisted by Photonic Crystals",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux, Christian Seassal",
       journal: "ACS Photonics",
       journal_link: "https://dx.doi.org/10.1021/acsphotonics.6c00212",
       pre_print: "https://hal.science/hal-05674388",
@@ -40,7 +40,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "Design meets simplicity: employing anhydrous precursors in microwave synthesis of NaGdF4:Yb3+,Tm3+ upconverting nanoparticles and their deposition inside mesoporous titania or silica thin films through spin-coating",
-      authors: "Moemen Sayour, Zainab Amjad, Damien Rinnert, Janyce Beaurain, Gilles Ledoux, Mimoun Aouine, Thibaut Cornier, Christian Seassal, Celine Chevalier, and Shashank Mishra",
+      authors: "Moemen Sayour, Zainab Amjad, Damien Rinnert, Janyce Beaurain, Gilles Ledoux, Mimoun Aouine, Thibaut Cornier, Christian Seassal, Celine Chevalier, Shashank Mishra",
       journal: "New Journal of Chemistry",
       journal_link: "https://dx.doi.org/10.1039/d6nj01706a",
       pre_print: "https://hal.science/hal-05793494v1",
@@ -49,7 +49,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "Exploring perturbations of square lattice photonic crystals for enhanced tailored dual band absorption",
-      authors: "Oumayma Habli, Damien Rinnert, Armand Caillon, Pierrig Le Cun, Christian Seassal, Olivier Deparis and Emmanuel Drouard",
+      authors: "Oumayma Habli, Damien Rinnert, Armand Caillon, Pierrig Le Cun, Christian Seassal, Olivier Deparis, Emmanuel Drouard",
       journal: "Optics Express",
       journal_link: "https://doi.org/10.1364/OE.608465",
       pre_print: "https://hal.science/hal-05829055v1",
@@ -68,14 +68,15 @@ const SITE_DATA = {
                            (souligné). Ommettez la ligne pour n'en
                            surligner aucun.
        conference        : intitulé de la conférence (affiché en italique)
-       invited           : "true" affiche le texte "Invited",
-                           "false" le masque */
+       type              : type de la communication, affiché en gras
+                           pour chaque entrée (ex. "Poster", "Oral",
+                           "Invited Oral") */
 
   conferences: [
     {
       year: 2024,
       title: "Upconversion metasurface for photocatalysis applications",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Hai Son Nguyen, Pierre Cremillieu, Benjamin Fornacciari, Aziz Benamrouche, Céline Chevalier, Jean-Louis Leclercq, Gilles Ledoux and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Hai Son Nguyen, Pierre Cremillieu, Benjamin Fornacciari, Aziz Benamrouche, Céline Chevalier, Jean-Louis Leclercq, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Damien Rinnert",
       conference: "SFO - Thermics & Nanophotonics thematic school",
       type: "Poster",
@@ -83,7 +84,7 @@ const SITE_DATA = {
     {
       year: 2025,
       title: "Excited-state absorption assisted by photonic crystals for upconversion and photon-avalanching in lanthanides-doped thin films",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Hai Son Nguyen, Gilles Ledoux, and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Hai Son Nguyen, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Damien Rinnert",
       conference: "GDR HOWDI - Light-Matter Interactions and Collective Effects",
       type: "Poster",
@@ -91,7 +92,7 @@ const SITE_DATA = {
     {
       year: 2025,
       title: "UV upconversion in Yb3+, Tm3+ assisted by photonic crystals for photocatalysis applications",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Damien Rinnert",
       conference: "SFP - Rencontres des Jeunes Physicien·nes",
       type: "Oral",
@@ -99,7 +100,7 @@ const SITE_DATA = {
     {
       year: 2025,
       title: "Etching-free rare-earth-doped Al2O3 and Y2O3 micro-devices made by Pulsed Laser Deposition and Lift-off",
-      authors: "Antoine Bernard, Antonio Pereira, Régis Orobtchouk, Hai Son Nguyen, Damien Rinnert, Christian Seassal, Yannick Guyot and Alban Gassenq",
+      authors: "Antoine Bernard, Antonio Pereira, Régis Orobtchouk, Hai Son Nguyen, Damien Rinnert, Christian Seassal, Yannick Guyot, Alban Gassenq",
       highlightedAuthor: "Antoine Bernard",
       conference: "CLEO/Europe and EQ-EC",
       type: "Oral",
@@ -107,7 +108,7 @@ const SITE_DATA = {
     {
       year: 2025,
       title: "UV upconversion in lanthanides-doped thin films assisted by photonic crystals",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Damien Rinnert",
       conference: "META",
       type: "Invited Oral",
@@ -115,7 +116,7 @@ const SITE_DATA = {
     {
       year: 2025,
       title: "UV Upconversion in Lanthanides assisted by Photonic Crystals for Solar Applications",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Damien Rinnert",
       conference: "International Forum on Energy & Informatics",
       type: "Oral",
@@ -123,7 +124,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "Heterogeneous photonics and nanophotonics, energy conversion and environmental sensing",
-      authors: "Yannis Billiet, Damien Rinnert, Huiru Ren, Emmanuel Drouard, Hai Son Nguyen, Xavier Letartre, Céline Chevalier, Jean-Louis Leclercq, Christian Grillet, Eric Tournié, Rémi Armand, Badhise Ben Bakir, Eric Puzenat, Shashank Mishra, Antonio Pereira, Laurent Cerutti, Gilles Ledoux and Christian Seassal",
+      authors: "Yannis Billiet, Damien Rinnert, Huiru Ren, Emmanuel Drouard, Hai Son Nguyen, Xavier Letartre, Céline Chevalier, Jean-Louis Leclercq, Christian Grillet, Eric Tournié, Rémi Armand, Badhise Ben Bakir, Eric Puzenat, Shashank Mishra, Antonio Pereira, Laurent Cerutti, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Christian Seassal",
       conference: "The ASEAN Plus Photonics Symposium",
       type: "Invited Oral",
@@ -131,7 +132,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "Multi-wavelength UV upconversion in lanthanides enhanced by photonic engineering",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Damien Rinnert",
       conference: "UPCON",
       type: "Oral",
@@ -139,7 +140,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "Photonic Crystal-based Nanophotonics in Light-Emitting Materials for Energy Conversion and Low Energy Photonics",
-      authors: "Tam Trong Nguyen, Damien Rinnert, Vui Nguyen Thi Anh, Emmanuel Drouard, Céline Chevalier, Quang-Huy Do, Johann Bouclé, Bernard Ratier, Rémi Antony, Gaëlle Allard, Shashank Mishra, Antonio Pereira, Gilles Le-doux, Emmanuelle Deleporte, Hai Son Nguyen and Christian Seassal",
+      authors: "Tam Trong Nguyen, Damien Rinnert, Vui Nguyen Thi Anh, Emmanuel Drouard, Céline Chevalier, Quang-Huy Do, Johann Bouclé, Bernard Ratier, Rémi Antony, Gaëlle Allard, Shashank Mishra, Antonio Pereira, Gilles Ledoux, Emmanuelle Deleporte, Hai Son Nguyen, Christian Seassal",
       highlightedAuthor: "Christian Seassal",
       conference: "EMP26",
       type: "Invited Oral",
@@ -147,7 +148,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "Cristaux photoniques pour améliorer l'upconversion dans les terres rares",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux and Christian Seassal",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Gilles Ledoux, Christian Seassal",
       highlightedAuthor: "Damien Rinnert",
       conference: "SFO - Optique BFC",
       type: "Oral",
@@ -155,7 +156,7 @@ const SITE_DATA = {
     {
       year: 2026,
       title: "UV upconversion assisted by photonic crystals",
-      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Christian Seassal and Gilles Ledoux",
+      authors: "Damien Rinnert, Emmanuel Drouard, Antonio Pereira, Céline Chevalier, Aziz Benamrouche, Benjamin Fornacciari, Hai Son Nguyen, Christian Seassal, Gilles Ledoux",
       highlightedAuthor: "Gilles Ledoux",
       conference: "IS-OM10",
       type: "Poster",
