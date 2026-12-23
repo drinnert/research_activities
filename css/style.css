@@ -82,6 +82,28 @@ body {
   color: #000000;
 }
 
+/* Bouton téléchargement CV : sous l'e-mail */
+.intro-cv {
+  margin-top: 0.75rem;
+}
+
+.cv-button {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  background-color: #000000;
+  color: #ffffff;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cv-button:hover {
+  background-color: #333333;
+}
+
 /* Photo de profil : cercle à droite */
 .intro-photo {
   width: 200px;
