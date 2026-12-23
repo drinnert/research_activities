@@ -286,6 +286,13 @@ body {
   padding: 1.5rem 0;
 }
 
+/* Mention de crédit : petite police en italique */
+.footer-credit {
+  font-size: 0.75rem;
+  font-style: italic;
+  margin-bottom: 0.25rem;
+}
+
 /* ---- Petite taille d'écran (mobile) ---- */
 @media (max-width: 600px) {
   /* Sur mobile, le texte et la photo passent l'un sous l'autre */

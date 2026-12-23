@@ -90,5 +90,8 @@ const SITE_CONFIG = {
 
   footer: {
     text: "Research Activities", // Phrase affichée dans le pied de page
+    // Mention affichée en petite police et en italique,
+    // juste au-dessus de la ligne d'auteur
+    credit: "This website was created using Vibe by Mistral AI",
   },
 };
