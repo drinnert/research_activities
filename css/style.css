@@ -82,6 +82,22 @@ body {
   color: #000000;
 }
 
+/* Liens externes (Google Scholar, ORCID) : sous l'e-mail.
+   Même style que les liens .entry-link des onglets :
+   texte noir, soulignement natif du navigateur. */
+.intro-links {
+  margin-top: 0.25rem;
+}
+
+.intro-links a {
+  color: #000000;
+}
+
+.intro-links-separator {
+  margin: 0 0.5rem;
+  color: #000000;
+}
+
 /* Bouton téléchargement CV : sous l'e-mail */
 .intro-cv {
   margin-top: 0.75rem;
