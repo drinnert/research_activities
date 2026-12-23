@@ -68,8 +68,9 @@ const SITE_DATA = {
                            (souligné). Ommettez la ligne pour n'en
                            surligner aucun.
        conference        : intitulé de la conférence (affiché en italique)
-       invited           : "true" affiche le texte "Invited",
-                           "false" le masque */
+       type              : type de la communication, affiché en gras
+                           pour chaque entrée (ex. "Poster", "Oral",
+                           "Invited Oral") */
 
   conferences: [
     {

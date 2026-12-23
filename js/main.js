@@ -262,8 +262,8 @@ function buildPublications(publications) {
 /*
  * Onglet "Conference Communications" :
  * titre en gras, auteurs (avec surlignage possible d'un auteur),
- * conférence en italique, et mention "Invited" uniquement si
- * invited = "true" dans js/data.js.
+ * conférence en italique, et type (Poster, Oral, Invited Oral...)
+ * affiché en gras pour chaque entrée.
  */
 function buildConferences(conferences) {
   return buildYearGroups(conferences, (conf) => {
@@ -283,12 +283,12 @@ function buildConferences(conferences) {
     item.appendChild(buildAuthors(conf.authors, conf.highlightedAuthor));
     item.appendChild(venue);
 
-    // "Invited" affiché uniquement si invited = "true" dans les données
-    if (String(conf.invited) === "true") {
-      const invited = document.createElement("span");
-      invited.className = "entry-invited";
-      invited.textContent = "Invited";
-      item.appendChild(invited);
+    // Type de communication affiché en gras pour chaque entrée
+    if (conf.type) {
+      const type = document.createElement("span");
+      type.className = "entry-type";
+      type.textContent = conf.type;
+      item.appendChild(type);
     }
 
     return item;

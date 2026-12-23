@@ -246,8 +246,9 @@ body {
   margin-right: 0;
 }
 
-/* Mention "Invited" (uniquement si invited = "true" dans js/data.js) */
-.entry-invited {
+/* Type de communication (Poster, Oral, Invited Oral...) :
+   affiché en gras pour chaque entrée */
+.entry-type {
   display: inline-block;
   margin-top: 0.25rem;
   font-weight: bold;
